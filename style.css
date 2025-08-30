@@ -1,0 +1,67 @@
+:root {
+  --myhraki-purple: #7926af;
+}
+body {
+  background: #fff;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--myhraki-purple);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+header img { height: 55px; }
+header h1 {
+  flex: 1;
+  text-align: right;
+  font-size: 1.7em;
+  font-weight: bold;
+  color: var(--myhraki-purple);
+  margin: 0;
+}
+.row-flex {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.section { width: 48%; font-size: 0.97em; line-height: 1.5; }
+.header-title { font-weight: bold; margin-bottom: 3px; color: var(--myhraki-purple); font-size: 1.09em; }
+
+.invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 22px;
+  margin-bottom: 20px;
+  font-size: 0.95em;
+}
+.invoice-table th, .invoice-table td {
+  border: 1px solid #aaa;
+  padding: 7px 8px;
+  text-align: left;
+  vertical-align: top;
+  word-wrap: break-word;
+}
+.invoice-table th {
+  background: #efe6f5;
+  font-weight: bold;
+  color: var(--myhraki-purple);
+}
+.total-row td {
+  font-weight: bold;
+  background: #efe6f5;
+  color: var(--myhraki-purple);
+}
+.signature { text-align: right; margin-top: 36px; font-style: italic; font-size: 1em; color: var(--myhraki-purple); }
+.note { color: #444; font-size: 0.97em; margin-top: 6px; margin-bottom: 0; }
+a, a:visited { color: var(--myhraki-purple); text-decoration: underline; }
+
+/* Page break handling for PDF */
+.page-break {
+  page-break-inside: avoid;
+  page-break-after: auto;
+}

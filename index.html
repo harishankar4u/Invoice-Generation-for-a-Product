@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Invoice Form</title>
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+  <h1>Create Invoice</h1>
+  <form id="invoiceForm">
+    <label>Invoice No:
+      <input type="text" name="invoiceNo" required>
+    </label>
+    <label>Invoice Date:
+      <input type="date" name="invoiceDate" required>
+    </label>
+    <label>Order No:
+      <input type="text" name="orderNo">
+    </label>
+    <label>Order Date:
+      <input type="date" name="orderDate">
+    </label>
+    <label>Channel:
+      <input type="text" name="channel">
+    </label>
+    <label>Shipped By:
+      <input type="text" name="shippedBy">
+    </label>
+    <label>AWB No:
+      <input type="text" name="awbNo">
+    </label>
+    <label>Payment Method:
+      <select name="payment">
+        <option value="prepaid">Prepaid</option>
+        <option value="cod">Cash on Delivery</option>
+      </select>
+    </label>
+
+    <h3>Shipping Address</h3>
+    <textarea name="shippingAddress" rows="4" required></textarea>
+
+    <h3>Delivery Address</h3>
+    <textarea name="deliveryAddress" rows="4" required></textarea>
+
+    <h3>Products (JSON format)</h3>
+    <textarea name="products" rows="6" required>
+[{
+  "sno":1,
+  "name":"Kumkumadi Face Mask - 30gm",
+  "sku":"8070aec9c03b7364d367bf236cab13b7",
+  "hsn":"3004",
+  "qty":1,
+  "unitPrice":"Rs. 300.00",
+  "discount":"0.00",
+  "taxable":"300.00",
+  "cgst":"0.00 | 0%",
+  "sgst":"0.00 | 0%",
+  "total":"300.00"
+},
+{
+  "sno":2,
+  "name":"Shipping Charges",
+  "sku":"",
+  "hsn":"",
+  "qty":"",
+  "unitPrice":"100.00",
+  "discount":"",
+  "taxable":"",
+  "cgst":"0.00 | 0%",
+  "sgst":"0.00 | 0%",
+  "total":"100.00"
+}]
+    </textarea>
+
+    <label>Net Total:
+      <input type="text" name="netTotal" value="400.00">
+    </label>
+
+    <button type="submit">Generate PDF</button>
+  </form>
+  <script src="form.js"></script>
+</body>
+</html>

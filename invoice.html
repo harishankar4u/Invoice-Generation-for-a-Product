@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Invoice</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+  <div id="invoice">
+    <header>
+      <img src="myhraki-logo.png" alt="Myhraki Logo">
+      <h1>TAX INVOICE</h1>
+    </header>
+
+    <div class="row-flex">
+      <div class="section">
+        <div class="header-title">SHIPPING ADDRESS:</div>
+        <div class="address" id="shippingAddress"></div>
+      </div>
+      <div class="section">
+        <div class="header-title">DELIVERY ADDRESS:</div>
+        <div class="address" id="deliveryAddress"></div>
+      </div>
+    </div>
+
+    <div class="row-flex">
+      <div class="section">
+        <div class="header-title">INVOICE DETAILS:</div>
+        <div class="details" id="invoiceDetails"></div>
+      </div>
+      <div class="section">
+        <div class="details" id="shippingDetails"></div>
+      </div>
+    </div>
+
+    <table class="invoice-table" id="productsTable">
+      <thead>
+        <tr>
+          <th>S.NO.</th>
+          <th>PRODUCT NAME</th>
+          <th>HSN</th>
+          <th>QTY</th>
+          <th>UNIT PRICE</th>
+          <th>UNIT DISCOUNT</th>
+          <th>TAXABLE VALUE</th>
+          <th>CGST (Value | %)</th>
+          <th>SGST (Value | %)</th>
+          <th>TOTAL (Including GST)</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+      <tfoot>
+        <tr class="total-row">
+          <td colspan="9" style="text-align:right;">NET TOTAL (In Value)</td>
+          <td id="netTotal"></td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <div class="note">Whether tax is payable under reverse charge - <strong>No</strong></div>
+    <div class="signature">Authorized Signature for <strong>Myhraki</strong></div>
+  </div>
+
+  <script src="invoice.js"></script>
+</body>
+</html>
